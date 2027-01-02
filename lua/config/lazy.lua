@@ -35,6 +35,7 @@ end
 
 -- Setup lazy.nvim with the specified configuration
 require("lazy").setup({
+
   spec = {
     -- Add LazyVim and import its plugins
     { "LazyVim/LazyVim", import = "lazyvim.plugins" },
@@ -85,6 +86,9 @@ require("lazy").setup({
     -- version = "*", -- Try installing the latest stable version for plugins that support semver
   },
   install = { colorscheme = { "tokyonight", "habamax" } }, -- Specify colorschemes to install
+  git = {
+    timeout = 300,
+  },
   checker = { enabled = true }, -- Automatically check for plugin updates
   performance = {
     rtp = {
